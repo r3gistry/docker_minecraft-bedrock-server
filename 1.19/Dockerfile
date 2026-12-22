@@ -6,7 +6,7 @@ LABEL description="Minecraft-Bedrock-Server in Docker."
 WORKDIR /tmp/
 
 ADD \
-https://minecraft.azureedge.net/bin-linux/bedrock-server-1.19.10.20.zip \
+https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.19.10.20.zip \
 .
 
 RUN \
